@@ -24,6 +24,12 @@
 * The user must be able to see the train time of departure and arrival station.  
 
 **Trip Requirements**
-* The train must have a scanning system at the each door.
+* The train must have a scanning system at each door.
 * The scanner must have a touch pad so that the user can manually type his/her ID in case they lost their phone.
 * The user will be charged as soon as they scan out of the train.
+* If there is insufficient fund when the user scan out, the remaining amount will be deducted when the user load points.
+* If the user have to switch trains before destination, the app will display the next station and platform where the user will take next train.
+* The next train location must be displayed on the map and the arrival time at the next platform where the user switch trains.
+***
+**Nonfunctional Requirements** 
+
