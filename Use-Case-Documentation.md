@@ -16,11 +16,11 @@ _**Step-by-Step Description**_
 5. The app will send user ID as an email or SMS depending on what they registered with.
 ***
 
-**Name: Purchase Points Use Case**
+**Name: Teller Points purchase Use Case**
 
 **User:** Commuter, Teller
 
-**Brief Description:** The purchase points use case allow the user to purchase the points at the teller or electronically by linking the card.
+**Brief Description:** The teller points purchase use case allow the user to purchase the points at the teller.
 
 _**Step-by-Step Description**_
 1. The commuter can load points to the teller at the train station.
