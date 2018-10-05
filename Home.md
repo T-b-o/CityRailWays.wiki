@@ -17,7 +17,7 @@ Contents:
 * [Requirements Document](Requirements-Documentation)
 * [Use Cases](Use-Case-Documentation)
 * [Prototype](Prototype)
-* [Project Planner](Project-Planner)
+* [Project Planner](https://github.com/MasterTbo/CityRailWays/blob/master/Project%20Plan/CityRailWays.html)
 
 
 
